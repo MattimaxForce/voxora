@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="data/icons/voxora.svg" width="96" height="96" alt="Voxora logo" />
+  <img src="data/icons/Voxtora_banner.jpeg" width="96" height="96" alt="Voxora logo" />
 </p>
 
 <h1 align="center">Voxora</h1>
