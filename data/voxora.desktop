@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Voxora
+GenericName=Voice Typing
+Comment=100% local voice typing for Linux (Wayland & X11)
+Comment[it]=Digitazione vocale 100% locale per Linux (Wayland e X11)
+Exec=voxora-engine settings
+Icon=voxora
+Terminal=false
+Type=Application
+Categories=Utility;Accessibility;Audio;
+Keywords=voice;dictation;stt;vosk;speech;microphone;vocale;dettatura;
+StartupNotify=true
+StartupWMClass=io.github.voxora.Voxora

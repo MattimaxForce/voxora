@@ -1,0 +1,60 @@
+name: voxora
+arch: ${NFPM_ARCH}
+platform: linux
+version: ${VERSION}
+section: utils
+priority: optional
+maintainer: Voxora contributors
+description: |-
+  Digitazione vocale locale per Linux. Il riconoscimento vocale è offline.
+  I modelli linguistici non sono inclusi e vengono scaricati solo su scelta esplicita.
+vendor: Voxora contributors
+license: MIT
+contents:
+  - src: build/stage/usr/bin/voxora-engine
+    dst: /usr/bin/voxora-engine
+    file_info:
+      mode: 0755
+  - src: build/stage/usr/share/voxora/ui/*
+    dst: /usr/share/voxora/ui/
+    type: tree
+    file_info:
+      mode: 0644
+  - src: build/stage/usr/share/applications/voxora.desktop
+    dst: /usr/share/applications/voxora.desktop
+    file_info:
+      mode: 0644
+  - src: build/stage/usr/share/icons/hicolor/scalable/apps/voxora.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/voxora.svg
+    file_info:
+      mode: 0644
+  - src: LICENSE
+    dst: /usr/share/doc/voxora/copyright
+    file_info:
+      mode: 0644
+  - src: README.md
+    dst: /usr/share/doc/voxora/README.md
+    file_info:
+      mode: 0644
+deb:
+  depends:
+    - python3
+    - python3-gi
+    - gir1.2-gtk-4.0
+    - gir1.2-adw-1
+    - libasound2 | libasound2t64
+    - curl
+    - unzip
+    - xdotool
+    - ydotool
+rpm:
+  depends:
+    - python3
+    - python3-gobject
+    - gtk4
+    - libadwaita
+    - alsa-lib
+    - curl
+    - unzip
+    - xdotool
+    - ydotool
