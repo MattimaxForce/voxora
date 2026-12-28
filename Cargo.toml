@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "100% local voice typing engine for Linux (Wayland & X11)"
 license = "MIT"
-repository = "https://github.com/OWNER/voxora"
+repository = "https://github.com/MattimaxForce/voxora"
 
 [[bin]]
 name = "voxora-engine"

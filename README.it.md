@@ -12,7 +12,7 @@ Per la documentazione in inglese consulta [README.md](README.md).
 
 ## Download e installazione
 
-Apri [GitHub Releases](https://github.com/OWNER/voxora/releases/latest) e scarica il pacchetto adatto alla tua distribuzione e architettura.
+Apri [GitHub Releases](https://github.com/MattimaxForce/voxora/releases/latest) e scarica il pacchetto adatto alla tua distribuzione e architettura.
 
 | File | Sistemi | Installazione |
 |---|---|---|

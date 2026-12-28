@@ -12,7 +12,7 @@ Voxora lets you dictate into the focused text field using a global keyboard shor
 
 ## Download and install
 
-Open [GitHub Releases](https://github.com/OWNER/voxora/releases/latest) and download the package matching your Linux distribution and CPU architecture.
+Open [GitHub Releases](https://github.com/MattimaxForce/voxora/releases/latest) and download the package matching your Linux distribution and CPU architecture.
 
 | Release asset | Supported systems | How to install |
 |---|---|---|
