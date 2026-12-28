@@ -34,9 +34,9 @@ jobs:
         with:
           targets: ${{ matrix.rust_target }}
       - name: Install nfpm
-        uses: crazy-max/ghaction-setup-nfpm@v3
-        with:
-          version: latest
+        run: |
+          case "${{ matrix.arch }}" in amd64) A=x86_64 ;; *) A=arm64 ;; esac
+          curl -L --fail "https://github.com/goreleaser/nfpm/releases/download/v2.43.0/nfpm_2.43.0_Linux_${A}.tar.gz" | sudo tar -xz -C /usr/local/bin nfpm
       - name: Set package version
         id: version
         shell: bash
