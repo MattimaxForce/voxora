@@ -12,6 +12,7 @@ OUT="$ROOT/build/Voxora-${APP_ARCH}.AppImage"
 rm -rf "$APPDIR" && mkdir -p "$APPDIR"
 cp -a "$STAGE/." "$APPDIR/"
 cp "$ROOT/data/icons/voxora.svg" "$APPDIR/voxora.svg"
+cp "$APPDIR/usr/share/applications/voxora.desktop" "$APPDIR/voxora.desktop"
 sed -i 's|^Exec=.*|Exec=AppRun settings|' "$APPDIR/usr/share/applications/voxora.desktop"
 cat > "$APPDIR/AppRun" <<'RUN'
 #!/usr/bin/env bash
